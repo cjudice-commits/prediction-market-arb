@@ -1,1176 +1,1144 @@
 [
   {
     "asset": "BTC",
-    "kalshi_ticker": "KXBTCMAXMON-BTC-26NOV30-9750000",
-    "kalshi_strike": 97500.0,
-    "poly_slug": "will-bitcoin-reach-97pt5k-in-november-2026",
-    "poly_strike": 97500.0,
-    "active": true
-  },
-  {
-    "asset": "BTC",
-    "kalshi_ticker": "KXBTCMAXMON-BTC-26NOV30-9500000",
-    "kalshi_strike": 95000.0,
-    "poly_slug": "will-bitcoin-reach-95k-in-november-2026",
-    "poly_strike": 95000.0,
-    "active": true
-  },
-  {
-    "asset": "BTC",
-    "kalshi_ticker": "KXBTCMAXMON-BTC-26NOV30-9250000",
-    "kalshi_strike": 92500.0,
-    "poly_slug": "will-bitcoin-reach-92pt5k-in-november-2026",
-    "poly_strike": 92500.0,
-    "active": true
-  },
-  {
-    "asset": "BTC",
-    "kalshi_ticker": "KXBTCMAXMON-BTC-26NOV30-9000000",
-    "kalshi_strike": 90000.0,
-    "poly_slug": "will-bitcoin-reach-90k-in-november-2026",
-    "poly_strike": 90000.0,
-    "active": true
-  },
-  {
-    "asset": "BTC",
-    "kalshi_ticker": "KXBTCMAXMON-BTC-26NOV30-8750000",
-    "kalshi_strike": 87500.0,
-    "poly_slug": "will-bitcoin-reach-87pt5k-in-november-2026",
-    "poly_strike": 87500.0,
-    "active": true
-  },
-  {
-    "asset": "BTC",
-    "kalshi_ticker": "KXBTCMAXMON-BTC-26NOV30-8500000",
-    "kalshi_strike": 85000.0,
-    "poly_slug": "will-bitcoin-reach-85k-in-november-2026",
-    "poly_strike": 85000.0,
-    "active": true
-  },
-  {
-    "asset": "BTC",
-    "kalshi_ticker": "KXBTCMAXMON-BTC-26NOV30-8250000",
+    "kalshi_ticker": "KXBTCMAXMON-BTC-26DEC31-8250000",
     "kalshi_strike": 82500.0,
-    "poly_slug": "will-bitcoin-reach-82pt5k-in-november-2026",
+    "poly_slug": "will-bitcoin-reach-82pt5k-in-december-2026",
     "poly_strike": 82500.0,
     "active": true
   },
   {
     "asset": "BTC",
-    "kalshi_ticker": "KXBTCMAXMON-BTC-26NOV30-8000000",
+    "kalshi_ticker": "KXBTCMAXMON-BTC-26DEC31-8000000",
     "kalshi_strike": 80000.0,
-    "poly_slug": "will-bitcoin-reach-80k-in-november-2026",
+    "poly_slug": "will-bitcoin-reach-80k-in-december-2026",
     "poly_strike": 80000.0,
     "active": true
   },
   {
     "asset": "BTC",
-    "kalshi_ticker": "KXBTCMINMON-BTC-26NOV30-7500000",
+    "kalshi_ticker": "KXBTCMAXMON-BTC-26DEC31-7750000",
+    "kalshi_strike": 77500.0,
+    "poly_slug": "will-bitcoin-reach-77pt5k-in-december-2026",
+    "poly_strike": 77500.0,
+    "active": true
+  },
+  {
+    "asset": "BTC",
+    "kalshi_ticker": "KXBTCMAXMON-BTC-26DEC31-7500000",
     "kalshi_strike": 75000.0,
-    "poly_slug": "will-bitcoin-dip-to-75k-in-november-2026",
+    "poly_slug": "will-bitcoin-reach-75k-in-december-2026",
     "poly_strike": 75000.0,
     "active": true
   },
   {
     "asset": "BTC",
-    "kalshi_ticker": "KXBTCMINMON-BTC-26NOV30-7250000",
+    "kalshi_ticker": "KXBTCMAXMON-BTC-26DEC31-7250000",
     "kalshi_strike": 72500.0,
-    "poly_slug": "will-bitcoin-dip-to-72pt5k-in-november-2026",
+    "poly_slug": "will-bitcoin-reach-72pt5k-in-december-2026",
     "poly_strike": 72500.0,
     "active": true
   },
   {
     "asset": "BTC",
-    "kalshi_ticker": "KXBTCMINMON-BTC-26NOV30-7000000",
+    "kalshi_ticker": "KXBTCMAXMON-BTC-26DEC31-7000000",
     "kalshi_strike": 70000.0,
-    "poly_slug": "will-bitcoin-dip-to-70k-in-november-2026",
+    "poly_slug": "will-bitcoin-reach-70k-in-december-2026",
     "poly_strike": 70000.0,
     "active": true
   },
   {
     "asset": "BTC",
-    "kalshi_ticker": "KXBTCMINMON-BTC-26NOV30-6750000",
+    "kalshi_ticker": "KXBTCMAXMON-BTC-26DEC31-6750000",
     "kalshi_strike": 67500.0,
-    "poly_slug": "will-bitcoin-dip-to-67pt5k-in-november-2026",
+    "poly_slug": "will-bitcoin-reach-67pt5k-in-december-2026",
     "poly_strike": 67500.0,
     "active": true
   },
   {
     "asset": "BTC",
-    "kalshi_ticker": "KXBTCMINMON-BTC-26NOV30-6500000",
+    "kalshi_ticker": "KXBTCMAXMON-BTC-26DEC31-6500000",
     "kalshi_strike": 65000.0,
-    "poly_slug": "will-bitcoin-dip-to-65k-in-november-2026",
+    "poly_slug": "will-bitcoin-reach-65k-in-december-2026",
     "poly_strike": 65000.0,
     "active": true
   },
   {
     "asset": "BTC",
-    "kalshi_ticker": "KXBTCMINMON-BTC-26NOV30-6250000",
-    "kalshi_strike": 62500.0,
-    "poly_slug": "will-bitcoin-dip-to-62pt5k-in-november-2026",
-    "poly_strike": 62500.0,
-    "active": true
-  },
-  {
-    "asset": "BTC",
-    "kalshi_ticker": "KXBTCMINMON-BTC-26NOV30-6000000",
+    "kalshi_ticker": "KXBTCMINMON-BTC-26DEC31-6000000",
     "kalshi_strike": 60000.0,
-    "poly_slug": "will-bitcoin-dip-to-60k-in-november-2026",
+    "poly_slug": "will-bitcoin-dip-to-60k-in-december-2026",
     "poly_strike": 60000.0,
     "active": true
   },
   {
     "asset": "BTC",
-    "kalshi_ticker": "KXBTCMINMON-BTC-26NOV30-5750000",
+    "kalshi_ticker": "KXBTCMINMON-BTC-26DEC31-5750000",
     "kalshi_strike": 57500.0,
-    "poly_slug": "will-bitcoin-dip-to-57pt5k-in-november-2026",
+    "poly_slug": "will-bitcoin-dip-to-57pt5k-in-december-2026",
     "poly_strike": 57500.0,
     "active": true
   },
   {
-    "asset": "ETH",
-    "kalshi_ticker": "KXETHMAXMON-ETH-26NOV30-425000",
-    "kalshi_strike": 4250.0,
-    "poly_slug": "will-ethereum-reach-3500-in-november-2026",
-    "poly_strike": 3500.0,
+    "asset": "BTC",
+    "kalshi_ticker": "KXBTCMINMON-BTC-26DEC31-5500000",
+    "kalshi_strike": 55000.0,
+    "poly_slug": "will-bitcoin-dip-to-55k-in-december-2026",
+    "poly_strike": 55000.0,
+    "active": true
+  },
+  {
+    "asset": "BTC",
+    "kalshi_ticker": "KXBTCMINMON-BTC-26DEC31-5250000",
+    "kalshi_strike": 52500.0,
+    "poly_slug": "will-bitcoin-dip-to-52pt5k-in-december-2026",
+    "poly_strike": 52500.0,
+    "active": true
+  },
+  {
+    "asset": "BTC",
+    "kalshi_ticker": "KXBTCMINMON-BTC-26DEC31-5000000",
+    "kalshi_strike": 50000.0,
+    "poly_slug": "will-bitcoin-dip-to-50k-in-december-2026",
+    "poly_strike": 50000.0,
+    "active": true
+  },
+  {
+    "asset": "BTC",
+    "kalshi_ticker": "KXBTCMINMON-BTC-26DEC31-4750000",
+    "kalshi_strike": 47500.0,
+    "poly_slug": "will-bitcoin-dip-to-47pt5k-in-december-2026",
+    "poly_strike": 47500.0,
+    "active": true
+  },
+  {
+    "asset": "BTC",
+    "kalshi_ticker": "KXBTCMINMON-BTC-26DEC31-4500000",
+    "kalshi_strike": 45000.0,
+    "poly_slug": "will-bitcoin-dip-to-45k-in-december-2026",
+    "poly_strike": 45000.0,
+    "active": true
+  },
+  {
+    "asset": "BTC",
+    "kalshi_ticker": "KXBTCMINMON-BTC-26DEC31-4250000",
+    "kalshi_strike": 42500.0,
+    "poly_slug": "will-bitcoin-dip-to-42pt5k-in-december-2026",
+    "poly_strike": 42500.0,
     "active": true
   },
   {
     "asset": "ETH",
-    "kalshi_ticker": "KXETHMAXMON-ETH-26NOV30-400000",
-    "kalshi_strike": 4000.0,
-    "poly_slug": "will-ethereum-reach-3500-in-november-2026",
-    "poly_strike": 3500.0,
-    "active": true
-  },
-  {
-    "asset": "ETH",
-    "kalshi_ticker": "KXETHMAXMON-ETH-26NOV30-375000",
+    "kalshi_ticker": "KXETHMAXMON-ETH-26DEC31-375000",
     "kalshi_strike": 3750.0,
-    "poly_slug": "will-ethereum-reach-3500-in-november-2026",
-    "poly_strike": 3500.0,
-    "active": true
-  },
-  {
-    "asset": "ETH",
-    "kalshi_ticker": "KXETHMAXMON-ETH-26NOV30-350000",
-    "kalshi_strike": 3500.0,
-    "poly_slug": "will-ethereum-reach-3500-in-november-2026",
-    "poly_strike": 3500.0,
-    "active": true
-  },
-  {
-    "asset": "ETH",
-    "kalshi_ticker": "KXETHMAXMON-ETH-26NOV30-325000",
-    "kalshi_strike": 3250.0,
-    "poly_slug": "will-ethereum-reach-3100-in-november-2026",
-    "poly_strike": 3100.0,
-    "active": true
-  },
-  {
-    "asset": "ETH",
-    "kalshi_ticker": "KXETHMAXMON-ETH-26NOV30-300000",
-    "kalshi_strike": 3000.0,
-    "poly_slug": "will-ethereum-reach-3000-in-november-2026",
+    "poly_slug": "will-ethereum-reach-3000-in-december-2026",
     "poly_strike": 3000.0,
     "active": true
   },
   {
     "asset": "ETH",
-    "kalshi_ticker": "KXETHMAXMON-ETH-26NOV30-275000",
-    "kalshi_strike": 2750.0,
-    "poly_slug": "will-ethereum-reach-2800-in-november-2026",
-    "poly_strike": 2800.0,
+    "kalshi_ticker": "KXETHMAXMON-ETH-26DEC31-350000",
+    "kalshi_strike": 3500.0,
+    "poly_slug": "will-ethereum-reach-3000-in-december-2026",
+    "poly_strike": 3000.0,
     "active": true
   },
   {
     "asset": "ETH",
-    "kalshi_ticker": "KXETHMAXMON-ETH-26NOV30-250000",
+    "kalshi_ticker": "KXETHMAXMON-ETH-26DEC31-325000",
+    "kalshi_strike": 3250.0,
+    "poly_slug": "will-ethereum-reach-3000-in-december-2026",
+    "poly_strike": 3000.0,
+    "active": true
+  },
+  {
+    "asset": "ETH",
+    "kalshi_ticker": "KXETHMAXMON-ETH-26DEC31-300000",
+    "kalshi_strike": 3000.0,
+    "poly_slug": "will-ethereum-reach-3000-in-december-2026",
+    "poly_strike": 3000.0,
+    "active": true
+  },
+  {
+    "asset": "ETH",
+    "kalshi_ticker": "KXETHMAXMON-ETH-26DEC31-275000",
+    "kalshi_strike": 2750.0,
+    "poly_slug": "will-ethereum-reach-3000-in-december-2026",
+    "poly_strike": 3000.0,
+    "active": true
+  },
+  {
+    "asset": "ETH",
+    "kalshi_ticker": "KXETHMAXMON-ETH-26DEC31-250000",
     "kalshi_strike": 2500.0,
-    "poly_slug": "will-ethereum-reach-2500-in-november-2026",
+    "poly_slug": "will-ethereum-reach-2500-in-december-2026",
     "poly_strike": 2500.0,
     "active": true
   },
   {
     "asset": "ETH",
-    "kalshi_ticker": "KXETHMINMON-ETH-26NOV30-200000",
+    "kalshi_ticker": "KXETHMAXMON-ETH-26DEC31-225000",
+    "kalshi_strike": 2250.0,
+    "poly_slug": "will-ethereum-reach-2300-in-december-2026",
+    "poly_strike": 2300.0,
+    "active": true
+  },
+  {
+    "asset": "ETH",
+    "kalshi_ticker": "KXETHMAXMON-ETH-26DEC31-200000",
     "kalshi_strike": 2000.0,
-    "poly_slug": "will-ethereum-dip-to-2000-in-november-2026",
+    "poly_slug": "will-ethereum-reach-2000-in-december-2026",
     "poly_strike": 2000.0,
     "active": true
   },
   {
     "asset": "ETH",
-    "kalshi_ticker": "KXETHMINMON-ETH-26NOV30-175000",
-    "kalshi_strike": 1750.0,
-    "poly_slug": "will-ethereum-dip-to-1800-in-november-2026",
-    "poly_strike": 1800.0,
-    "active": true
-  },
-  {
-    "asset": "ETH",
-    "kalshi_ticker": "KXETHMINMON-ETH-26NOV30-150000",
+    "kalshi_ticker": "KXETHMINMON-ETH-26DEC31-150000",
     "kalshi_strike": 1500.0,
-    "poly_slug": "will-ethereum-dip-to-1500-in-november-2026",
+    "poly_slug": "will-ethereum-dip-to-1500-in-december-2026",
     "poly_strike": 1500.0,
     "active": true
   },
   {
     "asset": "ETH",
-    "kalshi_ticker": "KXETHMINMON-ETH-26NOV30-125000",
+    "kalshi_ticker": "KXETHMINMON-ETH-26DEC31-125000",
     "kalshi_strike": 1250.0,
-    "poly_slug": "will-ethereum-dip-to-1300-in-november-2026",
+    "poly_slug": "will-ethereum-dip-to-1300-in-december-2026",
     "poly_strike": 1300.0,
     "active": true
   },
   {
     "asset": "ETH",
-    "kalshi_ticker": "KXETHMINMON-ETH-26NOV30-100000",
+    "kalshi_ticker": "KXETHMINMON-ETH-26DEC31-100000",
     "kalshi_strike": 1000.0,
-    "poly_slug": "will-ethereum-dip-to-1300-in-november-2026",
-    "poly_strike": 1300.0,
+    "poly_slug": "will-ethereum-dip-to-1000-in-december-2026",
+    "poly_strike": 1000.0,
     "active": true
   },
   {
     "asset": "ETH",
-    "kalshi_ticker": "KXETHMINMON-ETH-26NOV30-75000",
+    "kalshi_ticker": "KXETHMINMON-ETH-26DEC31-75000",
     "kalshi_strike": 750.0,
-    "poly_slug": "will-ethereum-dip-to-1300-in-november-2026",
-    "poly_strike": 1300.0,
+    "poly_slug": "will-ethereum-dip-to-800-in-december-2026",
+    "poly_strike": 800.0,
     "active": true
   },
   {
     "asset": "ETH",
-    "kalshi_ticker": "KXETHMINMON-ETH-26NOV30-50000",
+    "kalshi_ticker": "KXETHMINMON-ETH-26DEC31-50000",
     "kalshi_strike": 500.0,
-    "poly_slug": "will-ethereum-dip-to-1300-in-november-2026",
-    "poly_strike": 1300.0,
+    "poly_slug": "will-ethereum-dip-to-700-in-december-2026",
+    "poly_strike": 700.0,
     "active": true
   },
   {
     "asset": "ETH",
-    "kalshi_ticker": "KXETHMINMON-ETH-26NOV30-25000",
+    "kalshi_ticker": "KXETHMINMON-ETH-26DEC31-25000",
     "kalshi_strike": 250.0,
-    "poly_slug": "will-ethereum-dip-to-1300-in-november-2026",
-    "poly_strike": 1300.0,
+    "poly_slug": "will-ethereum-dip-to-700-in-december-2026",
+    "poly_strike": 700.0,
     "active": true
   },
   {
     "asset": "SOL",
-    "kalshi_ticker": "KXSOLMAXMON-SOL-26NOV30-13500",
-    "kalshi_strike": 135.0,
-    "poly_slug": "will-solana-reach-140-in-november-2026",
-    "poly_strike": 140.0,
-    "active": true
-  },
-  {
-    "asset": "SOL",
-    "kalshi_ticker": "KXSOLMAXMON-SOL-26NOV30-13000",
-    "kalshi_strike": 130.0,
-    "poly_slug": "will-solana-reach-130-in-november-2026",
-    "poly_strike": 130.0,
-    "active": true
-  },
-  {
-    "asset": "SOL",
-    "kalshi_ticker": "KXSOLMAXMON-SOL-26NOV30-12500",
-    "kalshi_strike": 125.0,
-    "poly_slug": "will-solana-reach-130-in-november-2026",
-    "poly_strike": 130.0,
-    "active": true
-  },
-  {
-    "asset": "SOL",
-    "kalshi_ticker": "KXSOLMAXMON-SOL-26NOV30-12000",
-    "kalshi_strike": 120.0,
-    "poly_slug": "will-solana-reach-120-in-november-2026",
-    "poly_strike": 120.0,
-    "active": true
-  },
-  {
-    "asset": "SOL",
-    "kalshi_ticker": "KXSOLMAXMON-SOL-26NOV30-11500",
+    "kalshi_ticker": "KXSOLMAXMON-SOL-26DEC31-11500",
     "kalshi_strike": 115.0,
-    "poly_slug": "will-solana-reach-120-in-november-2026",
+    "poly_slug": "will-solana-reach-120-in-december-2026",
     "poly_strike": 120.0,
     "active": true
   },
   {
     "asset": "SOL",
-    "kalshi_ticker": "KXSOLMAXMON-SOL-26NOV30-11000",
+    "kalshi_ticker": "KXSOLMAXMON-SOL-26DEC31-11000",
     "kalshi_strike": 110.0,
-    "poly_slug": "will-solana-reach-110-in-november-2026",
+    "poly_slug": "will-solana-reach-110-in-december-2026",
     "poly_strike": 110.0,
     "active": true
   },
   {
     "asset": "SOL",
-    "kalshi_ticker": "KXSOLMAXMON-SOL-26NOV30-10500",
+    "kalshi_ticker": "KXSOLMAXMON-SOL-26DEC31-10500",
     "kalshi_strike": 105.0,
-    "poly_slug": "will-solana-reach-110-in-november-2026",
+    "poly_slug": "will-solana-reach-110-in-december-2026",
     "poly_strike": 110.0,
     "active": true
   },
   {
     "asset": "SOL",
-    "kalshi_ticker": "KXSOLMAXMON-SOL-26NOV30-10000",
+    "kalshi_ticker": "KXSOLMAXMON-SOL-26DEC31-10000",
     "kalshi_strike": 100.0,
-    "poly_slug": "will-solana-reach-100-in-november-2026",
+    "poly_slug": "will-solana-reach-100-in-december-2026",
     "poly_strike": 100.0,
     "active": true
   },
   {
     "asset": "SOL",
-    "kalshi_ticker": "KXSOLMINMON-SOL-26NOV30-9000",
+    "kalshi_ticker": "KXSOLMAXMON-SOL-26DEC31-9500",
+    "kalshi_strike": 95.0,
+    "poly_slug": "will-solana-reach-100-in-december-2026",
+    "poly_strike": 100.0,
+    "active": true
+  },
+  {
+    "asset": "SOL",
+    "kalshi_ticker": "KXSOLMAXMON-SOL-26DEC31-9000",
     "kalshi_strike": 90.0,
-    "poly_slug": "will-solana-dip-to-90-in-november-2026",
+    "poly_slug": "will-solana-reach-90-in-december-2026",
     "poly_strike": 90.0,
     "active": true
   },
   {
     "asset": "SOL",
-    "kalshi_ticker": "KXSOLMINMON-SOL-26NOV30-8500",
+    "kalshi_ticker": "KXSOLMAXMON-SOL-26DEC31-8500",
     "kalshi_strike": 85.0,
-    "poly_slug": "will-solana-dip-to-90-in-november-2026",
+    "poly_slug": "will-solana-reach-90-in-december-2026",
     "poly_strike": 90.0,
     "active": true
   },
   {
     "asset": "SOL",
-    "kalshi_ticker": "KXSOLMINMON-SOL-26NOV30-8000",
+    "kalshi_ticker": "KXSOLMAXMON-SOL-26DEC31-8000",
     "kalshi_strike": 80.0,
-    "poly_slug": "will-solana-dip-to-80-in-november-2026",
+    "poly_slug": "will-solana-reach-80-in-december-2026",
     "poly_strike": 80.0,
     "active": true
   },
   {
     "asset": "SOL",
-    "kalshi_ticker": "KXSOLMINMON-SOL-26NOV30-7500",
-    "kalshi_strike": 75.0,
-    "poly_slug": "will-solana-dip-to-80-in-november-2026",
-    "poly_strike": 80.0,
-    "active": true
-  },
-  {
-    "asset": "SOL",
-    "kalshi_ticker": "KXSOLMINMON-SOL-26NOV30-7000",
+    "kalshi_ticker": "KXSOLMINMON-SOL-26DEC31-7000",
     "kalshi_strike": 70.0,
-    "poly_slug": "will-solana-dip-to-70-in-november-2026",
+    "poly_slug": "will-solana-dip-to-70-in-december-2026",
     "poly_strike": 70.0,
     "active": true
   },
   {
     "asset": "SOL",
-    "kalshi_ticker": "KXSOLMINMON-SOL-26NOV30-6500",
+    "kalshi_ticker": "KXSOLMINMON-SOL-26DEC31-6500",
     "kalshi_strike": 65.0,
-    "poly_slug": "will-solana-dip-to-70-in-november-2026",
+    "poly_slug": "will-solana-dip-to-70-in-december-2026",
     "poly_strike": 70.0,
     "active": true
   },
   {
     "asset": "SOL",
-    "kalshi_ticker": "KXSOLMINMON-SOL-26NOV30-6000",
+    "kalshi_ticker": "KXSOLMINMON-SOL-26DEC31-6000",
     "kalshi_strike": 60.0,
-    "poly_slug": "will-solana-dip-to-60-in-november-2026",
+    "poly_slug": "will-solana-dip-to-60-in-december-2026",
     "poly_strike": 60.0,
     "active": true
   },
   {
     "asset": "SOL",
-    "kalshi_ticker": "KXSOLMINMON-SOL-26NOV30-5500",
+    "kalshi_ticker": "KXSOLMINMON-SOL-26DEC31-5500",
     "kalshi_strike": 55.0,
-    "poly_slug": "will-solana-dip-to-60-in-november-2026",
+    "poly_slug": "will-solana-dip-to-60-in-december-2026",
     "poly_strike": 60.0,
     "active": true
   },
   {
-    "asset": "XRP",
-    "kalshi_ticker": "KXXRPMAXMON-XRP-26NOV30-200",
-    "kalshi_strike": 2.0,
-    "poly_slug": "will-xrp-reach-2-in-november-2026",
-    "poly_strike": 2.0,
+    "asset": "SOL",
+    "kalshi_ticker": "KXSOLMINMON-SOL-26DEC31-5000",
+    "kalshi_strike": 50.0,
+    "poly_slug": "will-solana-dip-to-50-in-december-2026",
+    "poly_strike": 50.0,
+    "active": true
+  },
+  {
+    "asset": "SOL",
+    "kalshi_ticker": "KXSOLMINMON-SOL-26DEC31-4500",
+    "kalshi_strike": 45.0,
+    "poly_slug": "will-solana-dip-to-50-in-december-2026",
+    "poly_strike": 50.0,
+    "active": true
+  },
+  {
+    "asset": "SOL",
+    "kalshi_ticker": "KXSOLMINMON-SOL-26DEC31-4000",
+    "kalshi_strike": 40.0,
+    "poly_slug": "will-solana-dip-to-40-in-december-2026",
+    "poly_strike": 40.0,
+    "active": true
+  },
+  {
+    "asset": "SOL",
+    "kalshi_ticker": "KXSOLMINMON-SOL-26DEC31-3500",
+    "kalshi_strike": 35.0,
+    "poly_slug": "will-solana-dip-to-40-in-december-2026",
+    "poly_strike": 40.0,
     "active": true
   },
   {
     "asset": "XRP",
-    "kalshi_ticker": "KXXRPMAXMON-XRP-26NOV30-190",
-    "kalshi_strike": 1.9,
-    "poly_slug": "will-xrp-reach-1pt8-in-november-2026",
-    "poly_strike": 1.8,
-    "active": true
-  },
-  {
-    "asset": "XRP",
-    "kalshi_ticker": "KXXRPMAXMON-XRP-26NOV30-180",
-    "kalshi_strike": 1.8,
-    "poly_slug": "will-xrp-reach-1pt8-in-november-2026",
-    "poly_strike": 1.8,
-    "active": true
-  },
-  {
-    "asset": "XRP",
-    "kalshi_ticker": "KXXRPMAXMON-XRP-26NOV30-170",
+    "kalshi_ticker": "KXXRPMAXMON-XRP-26DEC31-170",
     "kalshi_strike": 1.7,
-    "poly_slug": "will-xrp-reach-1pt6-in-november-2026",
+    "poly_slug": "will-xrp-reach-1pt6-in-december-2026",
     "poly_strike": 1.6,
     "active": true
   },
   {
     "asset": "XRP",
-    "kalshi_ticker": "KXXRPMAXMON-XRP-26NOV30-160",
+    "kalshi_ticker": "KXXRPMAXMON-XRP-26DEC31-160",
     "kalshi_strike": 1.6,
-    "poly_slug": "will-xrp-reach-1pt6-in-november-2026",
+    "poly_slug": "will-xrp-reach-1pt6-in-december-2026",
     "poly_strike": 1.6,
     "active": true
   },
   {
     "asset": "XRP",
-    "kalshi_ticker": "KXXRPMAXMON-XRP-26NOV30-150",
+    "kalshi_ticker": "KXXRPMAXMON-XRP-26DEC31-150",
     "kalshi_strike": 1.5,
-    "poly_slug": "will-xrp-reach-1pt6-in-november-2026",
+    "poly_slug": "will-xrp-reach-1pt6-in-december-2026",
     "poly_strike": 1.6,
     "active": true
   },
   {
     "asset": "XRP",
-    "kalshi_ticker": "KXXRPMAXMON-XRP-26NOV30-140",
+    "kalshi_ticker": "KXXRPMAXMON-XRP-26DEC31-140",
     "kalshi_strike": 1.4,
-    "poly_slug": "will-xrp-reach-1pt4-in-november-2026",
+    "poly_slug": "will-xrp-reach-1pt4-in-december-2026",
     "poly_strike": 1.4,
     "active": true
   },
   {
     "asset": "XRP",
-    "kalshi_ticker": "KXXRPMAXMON-XRP-26NOV30-130",
+    "kalshi_ticker": "KXXRPMAXMON-XRP-26DEC31-130",
     "kalshi_strike": 1.3,
-    "poly_slug": "will-xrp-reach-1pt4-in-november-2026",
+    "poly_slug": "will-xrp-reach-1pt4-in-december-2026",
     "poly_strike": 1.4,
     "active": true
   },
   {
     "asset": "XRP",
-    "kalshi_ticker": "KXXRPMINMON-XRP-26NOV30-120",
+    "kalshi_ticker": "KXXRPMAXMON-XRP-26DEC31-120",
     "kalshi_strike": 1.2,
-    "poly_slug": "will-xrp-dip-to-1pt2-in-november-2026",
+    "poly_slug": "will-xrp-reach-1pt2-in-december-2026",
     "poly_strike": 1.2,
     "active": true
   },
   {
     "asset": "XRP",
-    "kalshi_ticker": "KXXRPMINMON-XRP-26NOV30-110",
+    "kalshi_ticker": "KXXRPMAXMON-XRP-26DEC31-110",
     "kalshi_strike": 1.1,
-    "poly_slug": "will-xrp-dip-to-1pt2-in-november-2026",
+    "poly_slug": "will-xrp-reach-1pt2-in-december-2026",
     "poly_strike": 1.2,
     "active": true
   },
   {
     "asset": "XRP",
-    "kalshi_ticker": "KXXRPMINMON-XRP-26NOV30-100",
+    "kalshi_ticker": "KXXRPMAXMON-XRP-26DEC31-100",
     "kalshi_strike": 1.0,
-    "poly_slug": "will-xrp-dip-to-1-in-november-2026",
+    "poly_slug": "will-xrp-reach-1-in-december-2026",
     "poly_strike": 1.0,
     "active": true
   },
   {
     "asset": "XRP",
-    "kalshi_ticker": "KXXRPMINMON-XRP-26NOV30-090",
+    "kalshi_ticker": "KXXRPMINMON-XRP-26DEC31-090",
     "kalshi_strike": 0.9,
-    "poly_slug": "will-xrp-dip-to-1-in-november-2026",
-    "poly_strike": 1.0,
-    "active": true
-  },
-  {
-    "asset": "XRP",
-    "kalshi_ticker": "KXXRPMINMON-XRP-26NOV30-080",
-    "kalshi_strike": 0.8,
-    "poly_slug": "will-xrp-dip-to-0pt8-in-november-2026",
+    "poly_slug": "will-xrp-dip-to-0pt8-in-december-2026",
     "poly_strike": 0.8,
     "active": true
   },
   {
     "asset": "XRP",
-    "kalshi_ticker": "KXXRPMINMON-XRP-26NOV30-070",
+    "kalshi_ticker": "KXXRPMINMON-XRP-26DEC31-080",
+    "kalshi_strike": 0.8,
+    "poly_slug": "will-xrp-dip-to-0pt8-in-december-2026",
+    "poly_strike": 0.8,
+    "active": true
+  },
+  {
+    "asset": "XRP",
+    "kalshi_ticker": "KXXRPMINMON-XRP-26DEC31-070",
     "kalshi_strike": 0.7,
-    "poly_slug": "will-xrp-dip-to-0pt6-in-november-2026",
+    "poly_slug": "will-xrp-dip-to-0pt6-in-december-2026",
     "poly_strike": 0.6,
     "active": true
   },
   {
     "asset": "XRP",
-    "kalshi_ticker": "KXXRPMINMON-XRP-26NOV30-060",
+    "kalshi_ticker": "KXXRPMINMON-XRP-26DEC31-060",
     "kalshi_strike": 0.6,
-    "poly_slug": "will-xrp-dip-to-0pt6-in-november-2026",
+    "poly_slug": "will-xrp-dip-to-0pt6-in-december-2026",
     "poly_strike": 0.6,
     "active": true
   },
   {
     "asset": "XRP",
-    "kalshi_ticker": "KXXRPMINMON-XRP-26NOV30-050",
+    "kalshi_ticker": "KXXRPMINMON-XRP-26DEC31-050",
     "kalshi_strike": 0.5,
-    "poly_slug": "will-xrp-dip-to-0pt6-in-november-2026",
+    "poly_slug": "will-xrp-dip-to-0pt6-in-december-2026",
     "poly_strike": 0.6,
     "active": true
   },
   {
-    "asset": "DOGE",
-    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26NOV30-015",
-    "kalshi_strike": 0.15,
-    "poly_slug": "will-dogecoin-reach-0pt15-in-november-2026",
-    "poly_strike": 0.15,
+    "asset": "XRP",
+    "kalshi_ticker": "KXXRPMINMON-XRP-26DEC31-040",
+    "kalshi_strike": 0.4,
+    "poly_slug": "will-xrp-dip-to-0pt4-in-december-2026",
+    "poly_strike": 0.4,
+    "active": true
+  },
+  {
+    "asset": "XRP",
+    "kalshi_ticker": "KXXRPMINMON-XRP-26DEC31-030",
+    "kalshi_strike": 0.3,
+    "poly_slug": "will-xrp-dip-to-0pt2-in-december-2026",
+    "poly_strike": 0.2,
+    "active": true
+  },
+  {
+    "asset": "XRP",
+    "kalshi_ticker": "KXXRPMINMON-XRP-26DEC31-020",
+    "kalshi_strike": 0.2,
+    "poly_slug": "will-xrp-dip-to-0pt2-in-december-2026",
+    "poly_strike": 0.2,
     "active": true
   },
   {
     "asset": "DOGE",
-    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26NOV30-014",
-    "kalshi_strike": 0.14,
-    "poly_slug": "will-dogecoin-reach-0pt15-in-november-2026",
-    "poly_strike": 0.15,
-    "active": true
-  },
-  {
-    "asset": "DOGE",
-    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26NOV30-013",
+    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26DEC31-013",
     "kalshi_strike": 0.13,
-    "poly_slug": "will-dogecoin-reach-0pt15-in-november-2026",
+    "poly_slug": "will-dogecoin-reach-0pt15-in-december-2026",
     "poly_strike": 0.15,
     "active": true
   },
   {
     "asset": "DOGE",
-    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26NOV30-012",
+    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26DEC31-012",
     "kalshi_strike": 0.12,
-    "poly_slug": "will-dogecoin-reach-0pt1-in-november-2026",
+    "poly_slug": "will-dogecoin-reach-0pt1-in-december-2026",
     "poly_strike": 0.1,
     "active": true
   },
   {
     "asset": "DOGE",
-    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26NOV30-011",
+    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26DEC31-011",
     "kalshi_strike": 0.11,
-    "poly_slug": "will-dogecoin-reach-0pt1-in-november-2026",
+    "poly_slug": "will-dogecoin-reach-0pt1-in-december-2026",
     "poly_strike": 0.1,
     "active": true
   },
   {
     "asset": "DOGE",
-    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26NOV30-010",
+    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26DEC31-010",
     "kalshi_strike": 0.1,
-    "poly_slug": "will-dogecoin-reach-0pt1-in-november-2026",
+    "poly_slug": "will-dogecoin-reach-0pt1-in-december-2026",
     "poly_strike": 0.1,
     "active": true
   },
   {
     "asset": "DOGE",
-    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26NOV30-009",
+    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26DEC31-009",
     "kalshi_strike": 0.09,
-    "poly_slug": "will-dogecoin-reach-0pt1-in-november-2026",
+    "poly_slug": "will-dogecoin-reach-0pt1-in-december-2026",
     "poly_strike": 0.1,
     "active": true
   },
   {
     "asset": "DOGE",
-    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26NOV30-008",
+    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26DEC31-008",
     "kalshi_strike": 0.08,
-    "poly_slug": "will-dogecoin-reach-0pt1-in-november-2026",
+    "poly_slug": "will-dogecoin-reach-0pt1-in-december-2026",
     "poly_strike": 0.1,
     "active": true
   },
   {
     "asset": "DOGE",
-    "kalshi_ticker": "KXDOGEMINMON-DOGE-26NOV30-007",
+    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26DEC31-007",
     "kalshi_strike": 0.07,
-    "poly_slug": "will-dogecoin-dip-to-0pt05-in-november-2026",
-    "poly_strike": 0.05,
+    "poly_slug": "will-dogecoin-reach-0pt1-in-december-2026",
+    "poly_strike": 0.1,
     "active": true
   },
   {
     "asset": "DOGE",
-    "kalshi_ticker": "KXDOGEMINMON-DOGE-26NOV30-006",
+    "kalshi_ticker": "KXDOGEMAXMON-DOGE-26DEC31-006",
     "kalshi_strike": 0.06,
-    "poly_slug": "will-dogecoin-dip-to-0pt05-in-november-2026",
-    "poly_strike": 0.05,
+    "poly_slug": "will-dogecoin-reach-0pt1-in-december-2026",
+    "poly_strike": 0.1,
     "active": true
   },
   {
     "asset": "DOGE",
-    "kalshi_ticker": "KXDOGEMINMON-DOGE-26NOV30-005",
+    "kalshi_ticker": "KXDOGEMINMON-DOGE-26DEC31-005",
     "kalshi_strike": 0.05,
-    "poly_slug": "will-dogecoin-dip-to-0pt05-in-november-2026",
+    "poly_slug": "will-dogecoin-dip-to-0pt05-in-december-2026",
     "poly_strike": 0.05,
     "active": true
   },
   {
     "asset": "DOGE",
-    "kalshi_ticker": "KXDOGEMINMON-DOGE-26NOV30-004",
+    "kalshi_ticker": "KXDOGEMINMON-DOGE-26DEC31-004",
     "kalshi_strike": 0.04,
-    "poly_slug": "will-dogecoin-dip-to-0pt05-in-november-2026",
+    "poly_slug": "will-dogecoin-dip-to-0pt05-in-december-2026",
     "poly_strike": 0.05,
     "active": true
   },
   {
     "asset": "DOGE",
-    "kalshi_ticker": "KXDOGEMINMON-DOGE-26NOV30-003",
+    "kalshi_ticker": "KXDOGEMINMON-DOGE-26DEC31-003",
     "kalshi_strike": 0.03,
-    "poly_slug": "will-dogecoin-dip-to-0pt05-in-november-2026",
+    "poly_slug": "will-dogecoin-dip-to-0pt05-in-december-2026",
     "poly_strike": 0.05,
     "active": true
   },
   {
     "asset": "DOGE",
-    "kalshi_ticker": "KXDOGEMINMON-DOGE-26NOV30-002",
+    "kalshi_ticker": "KXDOGEMINMON-DOGE-26DEC31-002",
     "kalshi_strike": 0.02,
-    "poly_slug": "will-dogecoin-dip-to-0pt05-in-november-2026",
+    "poly_slug": "will-dogecoin-dip-to-0pt05-in-december-2026",
     "poly_strike": 0.05,
     "active": true
   },
   {
     "asset": "DOGE",
-    "kalshi_ticker": "KXDOGEMINMON-DOGE-26NOV30-001",
+    "kalshi_ticker": "KXDOGEMINMON-DOGE-26DEC31-001",
     "kalshi_strike": 0.01,
-    "poly_slug": "will-dogecoin-dip-to-0pt05-in-november-2026",
+    "poly_slug": "will-dogecoin-dip-to-0pt05-in-december-2026",
     "poly_strike": 0.05,
     "active": true
   },
   {
     "asset": "BNB",
-    "kalshi_ticker": "KXBNBMAXMON-BNB-26NOV30-82000",
-    "kalshi_strike": 820.0,
-    "poly_slug": "will-bnb-reach-800-in-november-2026",
-    "poly_strike": 800.0,
-    "active": true
-  },
-  {
-    "asset": "BNB",
-    "kalshi_ticker": "KXBNBMAXMON-BNB-26NOV30-81000",
-    "kalshi_strike": 810.0,
-    "poly_slug": "will-bnb-reach-800-in-november-2026",
-    "poly_strike": 800.0,
-    "active": true
-  },
-  {
-    "asset": "BNB",
-    "kalshi_ticker": "KXBNBMAXMON-BNB-26NOV30-80000",
-    "kalshi_strike": 800.0,
-    "poly_slug": "will-bnb-reach-800-in-november-2026",
-    "poly_strike": 800.0,
-    "active": true
-  },
-  {
-    "asset": "BNB",
-    "kalshi_ticker": "KXBNBMAXMON-BNB-26NOV30-79000",
-    "kalshi_strike": 790.0,
-    "poly_slug": "will-bnb-reach-800-in-november-2026",
-    "poly_strike": 800.0,
-    "active": true
-  },
-  {
-    "asset": "BNB",
-    "kalshi_ticker": "KXBNBMAXMON-BNB-26NOV30-78000",
-    "kalshi_strike": 780.0,
-    "poly_slug": "will-bnb-reach-800-in-november-2026",
-    "poly_strike": 800.0,
-    "active": true
-  },
-  {
-    "asset": "BNB",
-    "kalshi_ticker": "KXBNBMAXMON-BNB-26NOV30-77000",
-    "kalshi_strike": 770.0,
-    "poly_slug": "will-bnb-reach-800-in-november-2026",
-    "poly_strike": 800.0,
-    "active": true
-  },
-  {
-    "asset": "BNB",
-    "kalshi_ticker": "KXBNBMAXMON-BNB-26NOV30-76000",
-    "kalshi_strike": 760.0,
-    "poly_slug": "will-bnb-reach-800-in-november-2026",
-    "poly_strike": 800.0,
-    "active": true
-  },
-  {
-    "asset": "BNB",
-    "kalshi_ticker": "KXBNBMAXMON-BNB-26NOV30-75000",
-    "kalshi_strike": 750.0,
-    "poly_slug": "will-bnb-reach-800-in-november-2026",
-    "poly_strike": 800.0,
-    "active": true
-  },
-  {
-    "asset": "BNB",
-    "kalshi_ticker": "KXBNBMINMON-BNB-26NOV30-70000",
-    "kalshi_strike": 700.0,
-    "poly_slug": "will-bnb-dip-to-700-in-november-2026",
-    "poly_strike": 700.0,
-    "active": true
-  },
-  {
-    "asset": "BNB",
-    "kalshi_ticker": "KXBNBMINMON-BNB-26NOV30-69000",
-    "kalshi_strike": 690.0,
-    "poly_slug": "will-bnb-dip-to-700-in-november-2026",
-    "poly_strike": 700.0,
-    "active": true
-  },
-  {
-    "asset": "BNB",
-    "kalshi_ticker": "KXBNBMINMON-BNB-26NOV30-68000",
-    "kalshi_strike": 680.0,
-    "poly_slug": "will-bnb-dip-to-700-in-november-2026",
-    "poly_strike": 700.0,
-    "active": true
-  },
-  {
-    "asset": "BNB",
-    "kalshi_ticker": "KXBNBMINMON-BNB-26NOV30-67000",
+    "kalshi_ticker": "KXBNBMAXMON-BNB-26DEC31-67000",
     "kalshi_strike": 670.0,
-    "poly_slug": "will-bnb-dip-to-700-in-november-2026",
+    "poly_slug": "will-bnb-reach-700-in-december-2026",
     "poly_strike": 700.0,
     "active": true
   },
   {
     "asset": "BNB",
-    "kalshi_ticker": "KXBNBMINMON-BNB-26NOV30-66000",
+    "kalshi_ticker": "KXBNBMAXMON-BNB-26DEC31-66000",
     "kalshi_strike": 660.0,
-    "poly_slug": "will-bnb-dip-to-700-in-november-2026",
+    "poly_slug": "will-bnb-reach-700-in-december-2026",
     "poly_strike": 700.0,
     "active": true
   },
   {
     "asset": "BNB",
-    "kalshi_ticker": "KXBNBMINMON-BNB-26NOV30-65000",
+    "kalshi_ticker": "KXBNBMAXMON-BNB-26DEC31-65000",
     "kalshi_strike": 650.0,
-    "poly_slug": "will-bnb-dip-to-700-in-november-2026",
+    "poly_slug": "will-bnb-reach-700-in-december-2026",
     "poly_strike": 700.0,
     "active": true
   },
   {
     "asset": "BNB",
-    "kalshi_ticker": "KXBNBMINMON-BNB-26NOV30-64000",
+    "kalshi_ticker": "KXBNBMAXMON-BNB-26DEC31-64000",
     "kalshi_strike": 640.0,
-    "poly_slug": "will-bnb-dip-to-600-in-november-2026",
+    "poly_slug": "will-bnb-reach-600-in-december-2026",
     "poly_strike": 600.0,
     "active": true
   },
   {
     "asset": "BNB",
-    "kalshi_ticker": "KXBNBMINMON-BNB-26NOV30-63000",
+    "kalshi_ticker": "KXBNBMAXMON-BNB-26DEC31-63000",
     "kalshi_strike": 630.0,
-    "poly_slug": "will-bnb-dip-to-600-in-november-2026",
+    "poly_slug": "will-bnb-reach-600-in-december-2026",
     "poly_strike": 600.0,
     "active": true
   },
   {
-    "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26NOV30-10750",
-    "kalshi_strike": 107.5,
-    "poly_slug": "will-hyperliquid-reach-108-in-november-2026",
-    "poly_strike": 108.0,
+    "asset": "BNB",
+    "kalshi_ticker": "KXBNBMAXMON-BNB-26DEC31-62000",
+    "kalshi_strike": 620.0,
+    "poly_slug": "will-bnb-reach-600-in-december-2026",
+    "poly_strike": 600.0,
+    "active": true
+  },
+  {
+    "asset": "BNB",
+    "kalshi_ticker": "KXBNBMAXMON-BNB-26DEC31-61000",
+    "kalshi_strike": 610.0,
+    "poly_slug": "will-bnb-reach-600-in-december-2026",
+    "poly_strike": 600.0,
+    "active": true
+  },
+  {
+    "asset": "BNB",
+    "kalshi_ticker": "KXBNBMAXMON-BNB-26DEC31-60000",
+    "kalshi_strike": 600.0,
+    "poly_slug": "will-bnb-reach-600-in-december-2026",
+    "poly_strike": 600.0,
+    "active": true
+  },
+  {
+    "asset": "BNB",
+    "kalshi_ticker": "KXBNBMINMON-BNB-26DEC31-55000",
+    "kalshi_strike": 550.0,
+    "poly_slug": "will-bnb-dip-to-500-in-december-2026",
+    "poly_strike": 500.0,
+    "active": true
+  },
+  {
+    "asset": "BNB",
+    "kalshi_ticker": "KXBNBMINMON-BNB-26DEC31-54000",
+    "kalshi_strike": 540.0,
+    "poly_slug": "will-bnb-dip-to-500-in-december-2026",
+    "poly_strike": 500.0,
+    "active": true
+  },
+  {
+    "asset": "BNB",
+    "kalshi_ticker": "KXBNBMINMON-BNB-26DEC31-53000",
+    "kalshi_strike": 530.0,
+    "poly_slug": "will-bnb-dip-to-500-in-december-2026",
+    "poly_strike": 500.0,
+    "active": true
+  },
+  {
+    "asset": "BNB",
+    "kalshi_ticker": "KXBNBMINMON-BNB-26DEC31-52000",
+    "kalshi_strike": 520.0,
+    "poly_slug": "will-bnb-dip-to-500-in-december-2026",
+    "poly_strike": 500.0,
+    "active": true
+  },
+  {
+    "asset": "BNB",
+    "kalshi_ticker": "KXBNBMINMON-BNB-26DEC31-51000",
+    "kalshi_strike": 510.0,
+    "poly_slug": "will-bnb-dip-to-500-in-december-2026",
+    "poly_strike": 500.0,
+    "active": true
+  },
+  {
+    "asset": "BNB",
+    "kalshi_ticker": "KXBNBMINMON-BNB-26DEC31-50000",
+    "kalshi_strike": 500.0,
+    "poly_slug": "will-bnb-dip-to-500-in-december-2026",
+    "poly_strike": 500.0,
+    "active": true
+  },
+  {
+    "asset": "BNB",
+    "kalshi_ticker": "KXBNBMINMON-BNB-26DEC31-49000",
+    "kalshi_strike": 490.0,
+    "poly_slug": "will-bnb-dip-to-500-in-december-2026",
+    "poly_strike": 500.0,
+    "active": true
+  },
+  {
+    "asset": "BNB",
+    "kalshi_ticker": "KXBNBMINMON-BNB-26DEC31-48000",
+    "kalshi_strike": 480.0,
+    "poly_slug": "will-bnb-dip-to-500-in-december-2026",
+    "poly_strike": 500.0,
     "active": true
   },
   {
     "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26NOV30-10500",
-    "kalshi_strike": 105.0,
-    "poly_slug": "will-hyperliquid-reach-104-in-november-2026",
-    "poly_strike": 104.0,
+    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26DEC31-8750",
+    "kalshi_strike": 87.5,
+    "poly_slug": "will-hyperliquid-reach-88-in-december-2026",
+    "poly_strike": 88.0,
     "active": true
   },
   {
     "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26NOV30-10250",
-    "kalshi_strike": 102.5,
-    "poly_slug": "will-hyperliquid-reach-104-in-november-2026",
-    "poly_strike": 104.0,
-    "active": true
-  },
-  {
-    "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26NOV30-10000",
-    "kalshi_strike": 100.0,
-    "poly_slug": "will-hyperliquid-reach-100-in-november-2026",
-    "poly_strike": 100.0,
-    "active": true
-  },
-  {
-    "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26NOV30-9750",
-    "kalshi_strike": 97.5,
-    "poly_slug": "will-hyperliquid-reach-96-in-november-2026",
-    "poly_strike": 96.0,
-    "active": true
-  },
-  {
-    "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26NOV30-9500",
-    "kalshi_strike": 95.0,
-    "poly_slug": "will-hyperliquid-reach-96-in-november-2026",
-    "poly_strike": 96.0,
-    "active": true
-  },
-  {
-    "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26NOV30-9250",
-    "kalshi_strike": 92.5,
-    "poly_slug": "will-hyperliquid-reach-92-in-november-2026",
-    "poly_strike": 92.0,
-    "active": true
-  },
-  {
-    "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26NOV30-9000",
-    "kalshi_strike": 90.0,
-    "poly_slug": "will-hyperliquid-reach-92-in-november-2026",
-    "poly_strike": 92.0,
-    "active": true
-  },
-  {
-    "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMINMON-HYPE-26NOV30-8500",
+    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26DEC31-8500",
     "kalshi_strike": 85.0,
-    "poly_slug": "will-hyperliquid-dip-to-84-in-november-2026",
+    "poly_slug": "will-hyperliquid-reach-84-in-december-2026",
     "poly_strike": 84.0,
     "active": true
   },
   {
     "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMINMON-HYPE-26NOV30-8250",
+    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26DEC31-8250",
     "kalshi_strike": 82.5,
-    "poly_slug": "will-hyperliquid-dip-to-84-in-november-2026",
+    "poly_slug": "will-hyperliquid-reach-84-in-december-2026",
     "poly_strike": 84.0,
     "active": true
   },
   {
     "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMINMON-HYPE-26NOV30-8000",
+    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26DEC31-8000",
     "kalshi_strike": 80.0,
-    "poly_slug": "will-hyperliquid-dip-to-80-in-november-2026",
+    "poly_slug": "will-hyperliquid-reach-80-in-december-2026",
     "poly_strike": 80.0,
     "active": true
   },
   {
     "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMINMON-HYPE-26NOV30-7750",
+    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26DEC31-7750",
     "kalshi_strike": 77.5,
-    "poly_slug": "will-hyperliquid-dip-to-76-in-november-2026",
+    "poly_slug": "will-hyperliquid-reach-76-in-december-2026",
     "poly_strike": 76.0,
     "active": true
   },
   {
     "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMINMON-HYPE-26NOV30-7500",
+    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26DEC31-7500",
     "kalshi_strike": 75.0,
-    "poly_slug": "will-hyperliquid-dip-to-76-in-november-2026",
+    "poly_slug": "will-hyperliquid-reach-76-in-december-2026",
     "poly_strike": 76.0,
     "active": true
   },
   {
     "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMINMON-HYPE-26NOV30-7250",
+    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26DEC31-7250",
     "kalshi_strike": 72.5,
-    "poly_slug": "will-hyperliquid-dip-to-72-in-november-2026",
+    "poly_slug": "will-hyperliquid-reach-72-in-december-2026-from-december-1",
     "poly_strike": 72.0,
     "active": true
   },
   {
     "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMINMON-HYPE-26NOV30-7000",
+    "kalshi_ticker": "KXHYPEMAXMON-HYPE-26DEC31-7000",
     "kalshi_strike": 70.0,
-    "poly_slug": "will-hyperliquid-dip-to-72-in-november-2026",
+    "poly_slug": "will-hyperliquid-reach-72-in-december-2026-from-december-1",
     "poly_strike": 72.0,
     "active": true
   },
   {
     "asset": "HYPE",
-    "kalshi_ticker": "KXHYPEMINMON-HYPE-26NOV30-6750",
-    "kalshi_strike": 67.5,
-    "poly_slug": "will-hyperliquid-dip-to-68-in-november-2026",
-    "poly_strike": 68.0,
+    "kalshi_ticker": "KXHYPEMINMON-HYPE-26DEC31-6500",
+    "kalshi_strike": 65.0,
+    "poly_slug": "will-hyperliquid-dip-to-64-in-december-2026",
+    "poly_strike": 64.0,
+    "active": true
+  },
+  {
+    "asset": "HYPE",
+    "kalshi_ticker": "KXHYPEMINMON-HYPE-26DEC31-6250",
+    "kalshi_strike": 62.5,
+    "poly_slug": "will-hyperliquid-dip-to-64-in-december-2026",
+    "poly_strike": 64.0,
+    "active": true
+  },
+  {
+    "asset": "HYPE",
+    "kalshi_ticker": "KXHYPEMINMON-HYPE-26DEC31-6000",
+    "kalshi_strike": 60.0,
+    "poly_slug": "will-hyperliquid-dip-to-60-in-december-2026",
+    "poly_strike": 60.0,
+    "active": true
+  },
+  {
+    "asset": "HYPE",
+    "kalshi_ticker": "KXHYPEMINMON-HYPE-26DEC31-5750",
+    "kalshi_strike": 57.5,
+    "poly_slug": "will-hyperliquid-dip-to-56-in-december-2026",
+    "poly_strike": 56.0,
+    "active": true
+  },
+  {
+    "asset": "HYPE",
+    "kalshi_ticker": "KXHYPEMINMON-HYPE-26DEC31-5500",
+    "kalshi_strike": 55.0,
+    "poly_slug": "will-hyperliquid-dip-to-56-in-december-2026",
+    "poly_strike": 56.0,
+    "active": true
+  },
+  {
+    "asset": "HYPE",
+    "kalshi_ticker": "KXHYPEMINMON-HYPE-26DEC31-5250",
+    "kalshi_strike": 52.5,
+    "poly_slug": "will-hyperliquid-dip-to-52-in-december-2026",
+    "poly_strike": 52.0,
+    "active": true
+  },
+  {
+    "asset": "HYPE",
+    "kalshi_ticker": "KXHYPEMINMON-HYPE-26DEC31-5000",
+    "kalshi_strike": 50.0,
+    "poly_slug": "will-hyperliquid-dip-to-52-in-december-2026",
+    "poly_strike": 52.0,
+    "active": true
+  },
+  {
+    "asset": "HYPE",
+    "kalshi_ticker": "KXHYPEMINMON-HYPE-26DEC31-4750",
+    "kalshi_strike": 47.5,
+    "poly_slug": "will-hyperliquid-dip-to-52-in-december-2026",
+    "poly_strike": 52.0,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-152000",
-    "kalshi_strike": 1520.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-102000",
+    "kalshi_strike": 1020.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-151000",
-    "kalshi_strike": 1510.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-101000",
+    "kalshi_strike": 1010.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-150000",
-    "kalshi_strike": 1500.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-100000",
+    "kalshi_strike": 1000.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-149000",
-    "kalshi_strike": 1490.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-99000",
+    "kalshi_strike": 990.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-148000",
-    "kalshi_strike": 1480.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-98000",
+    "kalshi_strike": 980.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-147000",
-    "kalshi_strike": 1470.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-97000",
+    "kalshi_strike": 970.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-146000",
-    "kalshi_strike": 1460.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-96000",
+    "kalshi_strike": 960.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-145000",
-    "kalshi_strike": 1450.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-95000",
+    "kalshi_strike": 950.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-144000",
-    "kalshi_strike": 1440.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-94000",
+    "kalshi_strike": 940.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-143000",
-    "kalshi_strike": 1430.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-93000",
+    "kalshi_strike": 930.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-142000",
-    "kalshi_strike": 1420.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-92000",
+    "kalshi_strike": 920.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-141000",
-    "kalshi_strike": 1410.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-91000",
+    "kalshi_strike": 910.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-140000",
-    "kalshi_strike": 1400.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-90000",
+    "kalshi_strike": 900.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-139000",
-    "kalshi_strike": 1390.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-89000",
+    "kalshi_strike": 890.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-138000",
-    "kalshi_strike": 1380.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-88000",
+    "kalshi_strike": 880.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-137000",
-    "kalshi_strike": 1370.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-87000",
+    "kalshi_strike": 870.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-136000",
-    "kalshi_strike": 1360.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-86000",
+    "kalshi_strike": 860.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-135000",
-    "kalshi_strike": 1350.0,
+    "kalshi_ticker": "KXZECMAXMON-ZEC-26DEC31-85000",
+    "kalshi_strike": 850.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-134000",
-    "kalshi_strike": 1340.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-84000",
+    "kalshi_strike": 840.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-133000",
-    "kalshi_strike": 1330.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-83000",
+    "kalshi_strike": 830.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-132000",
-    "kalshi_strike": 1320.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-82000",
+    "kalshi_strike": 820.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-131000",
-    "kalshi_strike": 1310.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-81000",
+    "kalshi_strike": 810.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-130000",
-    "kalshi_strike": 1300.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-80000",
+    "kalshi_strike": 800.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-129000",
-    "kalshi_strike": 1290.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-79000",
+    "kalshi_strike": 790.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-128000",
-    "kalshi_strike": 1280.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-78000",
+    "kalshi_strike": 780.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-127000",
-    "kalshi_strike": 1270.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-77000",
+    "kalshi_strike": 770.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-126000",
-    "kalshi_strike": 1260.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-76000",
+    "kalshi_strike": 760.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMAXMON-ZEC-26NOV30-125000",
-    "kalshi_strike": 1250.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-75000",
+    "kalshi_strike": 750.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMINMON-ZEC-26NOV30-124000",
-    "kalshi_strike": 1240.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-74000",
+    "kalshi_strike": 740.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMINMON-ZEC-26NOV30-123000",
-    "kalshi_strike": 1230.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-73000",
+    "kalshi_strike": 730.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMINMON-ZEC-26NOV30-122000",
-    "kalshi_strike": 1220.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-72000",
+    "kalshi_strike": 720.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMINMON-ZEC-26NOV30-121000",
-    "kalshi_strike": 1210.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-71000",
+    "kalshi_strike": 710.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMINMON-ZEC-26NOV30-120000",
-    "kalshi_strike": 1200.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-70000",
+    "kalshi_strike": 700.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMINMON-ZEC-26NOV30-119000",
-    "kalshi_strike": 1190.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-69000",
+    "kalshi_strike": 690.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMINMON-ZEC-26NOV30-118000",
-    "kalshi_strike": 1180.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-68000",
+    "kalshi_strike": 680.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
   },
   {
     "asset": "ZEC",
-    "kalshi_ticker": "KXZECMINMON-ZEC-26NOV30-117000",
-    "kalshi_strike": 1170.0,
+    "kalshi_ticker": "KXZECMINMON-ZEC-26DEC31-67000",
+    "kalshi_strike": 670.0,
     "poly_slug": null,
     "poly_strike": null,
     "active": true
