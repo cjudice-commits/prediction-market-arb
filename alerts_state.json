@@ -1,7 +1,9 @@
 {
   "active": [
-    "KXBTCMAXMON-BTC-26DEC31-6500000|will-bitcoin-reach-65k-in-december-2026",
-    "KXBTCMAXMON-BTC-26DEC31-7750000|will-bitcoin-reach-77pt5k-in-december-2026"
+    "KXBTCMAXMON-BTC-26DEC31-7750000|will-bitcoin-reach-77pt5k-in-december-2026",
+    "KXBTCMINMON-BTC-26DEC31-4750000|will-bitcoin-dip-to-47pt5k-in-december-2026",
+    "KXSOLMINMON-SOL-26DEC31-6000|will-solana-dip-to-60-in-december-2026",
+    "KXXRPMINMON-XRP-26DEC31-060|will-xrp-dip-to-0pt6-in-december-2026"
   ],
-  "updated_at": "2026-12-03T07:04:19Z"
+  "updated_at": "2026-12-03T07:09:20Z"
 }
